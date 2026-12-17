@@ -1,0 +1,41 @@
+#EXTM3U
+#EXTINF:-1 group-title="Dansk TV",TV 2
+https://example.invalid/tv-2
+#EXTINF:-1 group-title="Dansk TV",TV3
+https://example.invalid/tv3
+#EXTINF:-1 group-title="Dansk TV",TV3+
+https://example.invalid/tv3+
+#EXTINF:-1 group-title="Dansk TV",TV 2 Charlie
+https://example.invalid/tv-2-charlie
+#EXTINF:-1 group-title="Dansk TV",Kanal 5
+https://example.invalid/kanal-5
+#EXTINF:-1 group-title="Dansk TV",TV3 Puls
+https://example.invalid/tv3-puls
+#EXTINF:-1 group-title="Sport",TV 2 Sport
+https://example.invalid/tv-2-sport
+#EXTINF:-1 group-title="Sport",TV 2 Sport X
+https://example.invalid/tv-2-sport-x
+#EXTINF:-1 group-title="Sport",TV3 Sport
+https://example.invalid/tv3-sport
+#EXTINF:-1 group-title="Sport",TV3 Max
+https://example.invalid/tv3-max
+#EXTINF:-1 group-title="Sport",Sky Sports
+https://example.invalid/sky-sports
+#EXTINF:-1 group-title="Sport",beIN Sports
+https://example.invalid/bein-sports
+#EXTINF:-1 group-title="Sport",SuperSport
+https://example.invalid/supersport
+#EXTINF:-1 group-title="Albansk TV",DigitAlb
+https://example.invalid/digitalb
+#EXTINF:-1 group-title="Albansk TV",Tring
+https://example.invalid/tring
+#EXTINF:-1 group-title="Albansk TV",Klan
+https://example.invalid/klan
+#EXTINF:-1 group-title="Albansk TV",Top Channel
+https://example.invalid/top-channel
+#EXTINF:-1 group-title="Albansk TV",Artmotion
+https://example.invalid/artmotion
+#EXTINF:-1 group-title="Film",Film VOD
+https://example.invalid/film-vod
+#EXTINF:-1 group-title="Serier",Serier VOD
+https://example.invalid/serier-vod
